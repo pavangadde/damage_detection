@@ -3,7 +3,7 @@
 This notebook uses NVIDIA Vision LLM to assess vehicle damage severity.
 
 You can visit NVIDIA site to get free inference APIs "https://build.nvidia.com/explore/discover"
-You can explore a variety of modles
+You can explore a variety of models
 
 ## Setup
 
